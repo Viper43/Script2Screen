@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+numpy
+pandas
+langchain
+langchain-community
+faiss-cpu 
+openai 
+pyttsx3 
+moviepy 
+requests
+python-dotenv
